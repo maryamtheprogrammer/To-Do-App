@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-App</title>
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            padding: 250px;
+            padding-left: 35%;
+            text-align: center;
+        }
+        div{
+            height: max-content;
+            width: 300px;
+            padding: 25px;
+            border: 2px solid rgb(0, 0, 0);
+            background-color: #dfdede;
+        }
+
+        input{
+            margin: 10px;
+            padding: 5px;
+            outline: none;
+            border: 1px solid #2f2f2f;
+            border-radius: 7px;
+            font-size: 18px;
+        }
+
+        .add{
+            padding: 5px;
+            background-color: green;
+            outline: none;
+            border: none;
+            font-size: 18px;
+        }
+
+        .add:hover{
+            background-color: rgb(2, 157, 2);
+            transition: .5s ease;
+        }
+
+        #list li{
+            font-size: 18px;
+            margin: 6px;
+        }
+    </style>
+</head>
+<body>
+   <div>
+     <h1>To Do List</h1>
+    <input type="text" id="inp" placeholder="Add a new task">
+    <button class="add" onclick="add()">➕</button>
+    <ol id="list">
+
+    </ol>
+   </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
